@@ -4,7 +4,7 @@ An end-to-end data engineering project that transforms synthetic order and shipm
 
 **Developer:** Jana Alghamdi  
 **Training program:** Madad – Modern Data Engineering for AI Systems (AE306), SDAIA Academy  
-**Notebook:** [Executed project notebook](notebooks/JanaAlghamdi_Maded_Modern_Data_Engineering_for_Artificial_Intelligence_Systems.ipynb)
+**Notebook:** [project notebook](notebooks/JanaAlghamdi_Maded_Modern_Data_Engineering_for_Artificial_Intelligence_Systems.ipynb)
 
 ## Project Overview
 
