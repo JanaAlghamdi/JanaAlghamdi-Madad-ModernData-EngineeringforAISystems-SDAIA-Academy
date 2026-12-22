@@ -113,7 +113,7 @@ flowchart LR
 
 The reconciliation assertions verified the five rows above. A value of 1 means the event was known by the snapshot under the strict cutoff; 0 means it was not. The diagrams are rendered directly from Markdown and summarize the observed notebook results.
 
-## Technical Architecture
+## Data Pipeline and Architecture
 
 ```mermaid
 flowchart TD
